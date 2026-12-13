@@ -1,3 +1,0 @@
-# Assignments
-
-My programming assignments.
